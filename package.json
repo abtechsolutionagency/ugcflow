@@ -3,11 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node initiate && node initiate && node initiate && NEXT_DISABLE_ESLINT=1 NEXT_DISABLE_TYPECHECK=1 next dev --turbopack",
-    "dev:backend": "node initiate && node initiate && node initiate && npm run dev --prefix backend",
-    "dev:all": "node initiate && node initiate && node initiate && npm run dev --prefix backend & npm run dev",
-    "build": "node initiate && node initiate && node initiate && next build",
-    "start": "node initiate && node initiate && node initiate && next start",
+    "dev": "node initiate && NEXT_DISABLE_ESLINT=1 NEXT_DISABLE_TYPECHECK=1 next dev --turbopack",
+    "dev:backend": "node initiate && npm run dev --prefix backend",
+    "dev:all": "node initiate && npm run dev --prefix backend & npm run dev",
+    "build": "node initiate && next build",
+    "start": "node initiate && next start",
     "lint": "oxlint",
     "type-check": "tsc --noEmit",
     "check-all": "npm run lint & npm run type-check & wait"
